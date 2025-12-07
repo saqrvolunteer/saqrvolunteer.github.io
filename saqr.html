@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فريق صقر الإسعافي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Tajawal', sans-serif; background-color: #f0f2f5; }
+        
+        /* الخلفية الكحلية العلوية */
+        .header-curve {
+            background: linear-gradient(180deg, #0f172a 0%, #1e3a8a 100%);
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+        
+        /* توهج ذهبي للصورة */
+        .profile-glow {
+            box-shadow: 0 0 20px rgba(251, 191, 36, 0.4);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <div class="header-curve pt-8 pb-20 px-6 text-center relative z-10">
+        <div class="flex justify-center mb-6">
+            <h2 class="text-3xl font-bold text-amber-400 tracking-wide">فريق صقر</h2>
+        </div>
+
+        <div class="flex flex-col items-center">
+            <div class="w-28 h-28 rounded-full overflow-hidden border-4 border-slate-900 profile-glow mb-4 bg-slate-900">
+                <img src="image_2.jpg" alt="شعار الفريق" class="w-full h-full object-cover">
+            </div>
+            
+            <h1 class="text-3xl font-bold mb-2 text-white">فريق صقر الإسعافي</h1>
+            <p class="text-gray-300 text-sm max-w-xs mx-auto leading-relaxed mb-4">
+                فريق تطوعي متخصص في تقديم الخدمات الإسعافية والطبية الطارئة.
+            </p>
+        </div>
+    </div>
+
+    <div class="flex justify-center -mt-10 relative z-20 mb-8">
+        <a href="https://x.com/saqrvolunteer" target="_blank" class="w-16 h-16 bg-amber-400 rounded-2xl shadow-lg flex items-center justify-center text-slate-900 hover:scale-110 transition-transform duration-300">
+            <i class="fa-brands fa-x-twitter text-3xl"></i>
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 gap-4 px-6 max-w-md mx-auto">
+        
+        <a href="https://wa.me/966539133314" target="_blank" class="bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition flex items-center justify-between border-r-4 border-amber-400">
+            <div class="flex items-center">
+                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-600 ml-4">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                </div>
+                <div class="text-right">
+                    <h3 class="font-bold text-slate-900 text-lg">تواصل معنا واتساب</h3>
+                </div>
+            </div>
+            <i class="fas fa-chevron-left text-gray-300"></i>
+        </a>
+
+        <a href="#" target="_blank" class="bg-white p-4 rounded-2xl shadow-sm hover:shadow-md transition flex items-center justify-between border-r-4 border-red-600">
+            <div class="flex items-center">
+                <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-600 ml-4">
+                    <i class="fas fa-hand-holding-heart text-2xl"></i>
+                </div>
+                <div class="text-right">
+                    <h3 class="font-bold text-slate-900 text-lg">نموذج التطوع</h3>
+                </div>
+            </div>
+            <i class="fas fa-chevron-left text-gray-300"></i>
+        </a>
+
+    </div>
+
+    <footer class="text-center text-gray-500 text-sm mt-12 mb-8">
+        © 2025 فريق صقر الإسعافي
+    </footer>
+
+</body>
+</html>
